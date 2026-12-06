@@ -4,10 +4,9 @@ use std::collections::HashMap;
 
 fn main() {
     let args: Vec<String> = env::args().collect();
-    let path = &args[1];
-    let part = &args[2];
+    let part = &args[1];
 
-    let input = fs::read_to_string(path).expect("Could not read {path}");
+    let input = fs::read_to_string("data/01/input.txt").expect("Could not read {path}");
     let lines: Vec<&str> = input.lines().collect();
 
     let mut counts: HashMap<&str, usize> = HashMap::new();
